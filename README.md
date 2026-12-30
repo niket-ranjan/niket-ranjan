@@ -37,24 +37,18 @@
 - Red Hat System Administration I (RH124)
 - Red Hat System Administration II (RH134)
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=niket-ranjan&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=niket-ranjan&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="49%" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niket-ranjan&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niket-ranjan&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="49%" alt="Most Used Languages"/>
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=niket-ranjan&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-### ✦ Code · Learn · Innovate ✦
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=niket-ranjan&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Activity"/>
 
 </div>
+
