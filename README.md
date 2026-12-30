@@ -1,45 +1,43 @@
 
 <div align="center">
 
+<img src="assets/niket-comic-banner.png" width="100%" alt="Niket Ranjan Comic Banner"/>
+
 # ✦ Niket Ranjan
 
-### AI/ML Engineer | Software Developer
+### AI/ML Engineer · Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=550&lines=Building+Intelligent+Applications;Exploring+AI+%26+Machine+Learning;Developing+Scalable+Solutions" />
+*Building intelligent systems and exploring emerging technologies.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/niket-ranjan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
 
 </div>
 
 ---
 
-### ◈ About Me
+## ◈ About Me
 
 - 🤖 AI/ML, OCR and Computer Vision enthusiast.
-- 💻 Programming with Java, C, C++ and Python.
+- 💻 Programming in Java, C, C++ and Python.
 - ☁️ Interested in Cloud Architecture and Automation.
 - 🐧 Exploring Linux, RHEL and AWS.
 
-### ⚡ Tech Stack
+## ⚡ Tech Stack
 
-<p align="center">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=java,c,cpp,python,js,html,css,fastapi,postgres,opencv,aws,linux,redhat,ansible,git,github&theme=dark&perline=8"/>
-</p>
 
-### 💼 Experience
+</div>
 
-**AI/ML Intern — BusinessNext**
-
-`Python` `OpenCV` `FastAPI` `YOLO`
-
-**AWS Cloud Project Intern — KIIT Kareer School**
-
-`AWS` `EC2` `RDS` `VPC` `Auto Scaling`
-
-### 🏅 Certifications
+## 🏅 Certifications
 
 - AWS Academy Graduate – Cloud Architecting
-- Red Hat System Administration I & II (RH124 / RH134)
+- Red Hat System Administration I (RH124)
+- Red Hat System Administration II (RH134)
 
-### 📊 GitHub Overview
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -47,7 +45,9 @@
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niket-ranjan&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=niket-ranjan&theme=tokyo-night&hide_border=true&area=true"/>
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=niket-ranjan&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -55,16 +55,6 @@
 
 <div align="center">
 
-<a href="https://github.com/niket-ranjan">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<br/><br/>
-
-*✦ Code. Create. Innovate. ✦*
+### ✦ Code · Learn · Innovate ✦
 
 </div>
